@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jannie's Dinner</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="main.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Jannie's Dinner</h1>
+        <p>The best burgers and pizzas in town.</p>
+    </header>
+
+    <main>
+        <section class="first"></section>
+
+        <section class="second">
+            <h4 class="none" style="display:none">Your Order</h4>
+            <!-- aquí se agregarán items y el total dinámicamente -->
+        </section>
+
+        <section class="modal" aria-hidden="true">
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Cerrar">×</button>
+                <h3>Eneter Card Details</h3>
+                <form id="card-form" autocomplete="on" novalidate>
+                    <label for="name">Nombre completo</label>
+                    <input id="name" name="name" type="text" autocomplete="cc-name" required placeholder="Ej. Ana Pérez"
+                        aria-required="true" />
+
+                    <label for="cardNumber">Número de tarjeta</label>
+                    <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number"
+                        required maxlength="19" placeholder="1234 5678 9012 3456" aria-required="true" />
+
+
+
+                    <label for="cvv">CVV</label>
+                    <input id="cvv" name="cvv" type="password" inputmode="numeric" autocomplete="cc-csc" required
+                        maxlength="4" placeholder="123" aria-required="true" />
+
+
+                    <button type="submit" class="order pay">PAY</button>
+                </form>
+            </div>
+        </section>
+        <section class="third">
+            <h4>Thanks for your order!</h4>
+
+        </section>
+    </main>
+</body>
+
+</html>
